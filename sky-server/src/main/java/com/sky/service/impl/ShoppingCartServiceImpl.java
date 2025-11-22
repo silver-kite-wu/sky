@@ -96,4 +96,26 @@ public class ShoppingCartServiceImpl implements ShoppingCartService {
         Long user = BaseContext.getCurrentId();
         shoppingCartMapper.deleteByUserId(user);
     }
+
+    @Override
+    public void subShoppingCart(ShoppingCartDTO shoppingCartDTO) {
+        //获取当前微信用户的id
+        Long user = BaseContext.getCurrentId();
+        ShoppingCart cart = ShoppingCart.builder()
+                .userId(user)
+                .build();
+        cart.setDishId(shoppingCartDTO.getDishId());
+        cart.setSetmealId(shoppingCartDTO.getSetmealId());
+        List<ShoppingCart> list = shoppingCartMapper.list(cart);
+        if (list != null && list.size() > 0){
+            ShoppingCart cartInDB = list.get(0);
+            if (cartInDB.getNumber() == 1){
+                shoppingCartMapper.delete(cartInDB);
+            }else {
+                cartInDB.setNumber(cartInDB.getNumber() - 1);
+                shoppingCartMapper.update(cartInDB);
+            }
+        }
+
+    }
 }

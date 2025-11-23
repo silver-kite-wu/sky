@@ -43,4 +43,10 @@ public interface ShoppingCartMapper {
      * @param cartInDB
      */
     void delete(ShoppingCart cartInDB);
+
+    /**
+     * 批量插入购物车数据
+     * @param shoppingCartList
+     */
+    void insertBatch(List<ShoppingCart> shoppingCartList);
 }

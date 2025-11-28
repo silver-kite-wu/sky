@@ -19,3 +19,8 @@ sky:
   wechat:
     appid: wx2e51b9d3439d0996
     secret: 437d472928cc535194e1ee50ff36297e
+    mch_id: 1561414331
+    mch-serial-no: 4B3B3DC35414AD50B1B755BAF8DE9CC7CF407606
+    refund-notify-url: http://3c7ae7fe.r16.cpolar.top/notify/refundSuccess
+    notify-url: http://3c7ae7fe.r16.cpolar.top/notify/paySuccess
+    api-v3-key: CZBK51236435wxpay4354343223FFDuv3

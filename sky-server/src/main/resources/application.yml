@@ -64,6 +64,13 @@ sky:
 
   wechat:
     appid: ${sky.wechat.appid}
-    secret: ${sky.wechat.secret }
+    secret: ${sky.wechat.secret}
+    mchid: ${sky.wechat.mch_id}
+    mch-serial-no: ${sky.wechat.mch-serial-no}
+    api-v3-key: ${sky.wechat.api-v3-key}
+    notify-url: ${sky.wechat.notify-url}
+    refund-notify-url: ${sky.wechat.refund-notify-url}
+#    private-key-file-path: ${sky.wechat.private-key-file-path}
+#    we-chat-pay-cert-file-path: ${sky.wechat.we-chat-pay-cert-file-path}
   shop:
     address: 北京市海淀区上地十街10号

@@ -1,5 +1,6 @@
 package com.sky.controller.admin;
 
+import com.sky.constant.MessageConstant;
 import com.sky.dto.OrdersCancelDTO;
 import com.sky.dto.OrdersConfirmDTO;
 import com.sky.dto.OrdersPageQueryDTO;
@@ -46,6 +47,7 @@ public class OrderController {
     @ApiOperation("各个状态的订单数量统计")
     public Result<OrderStatisticsVO> statistics() {
         OrderStatisticsVO orderStatisticsVO = orderService.statistics();
+        if (orderStatisticsVO == null)return Result.success(null);
         return Result.success(orderStatisticsVO);
     }
     /**

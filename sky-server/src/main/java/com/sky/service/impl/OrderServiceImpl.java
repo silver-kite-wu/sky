@@ -513,4 +513,23 @@ public class OrderServiceImpl implements OrderService {
 
         orderMapper.update(orders);
     }
+    /**
+     * 催单
+     *
+     * @param id
+     */
+    @Override
+    public void reminder(Long id) {
+        Orders ordersDB = orderMapper.getById(id);
+        if (ordersDB == null) {
+            throw new OrderBusinessException(MessageConstant.ORDER_NOT_FOUND);
+        }
+        log.info("开始发送消息");
+        Map map = new HashMap();
+        map.put("type", 1);//1表示催单
+        map.put("orderId", id);
+        map.put("content", "订单"+id+"已支付");
+        //向管理端发送消息
+        webSocketServer.sendToAllClient(JSON.toJSONString(map));
+    }
 }

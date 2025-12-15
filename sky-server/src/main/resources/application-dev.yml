@@ -8,19 +8,19 @@ sky:
     password: 123456
   alioss:
     endpoint: oss-cn-beijing.aliyuncs.com
-    access-key-id: LTAI5tLsuQjQxeDZMaJiRgn3
-    access-key-secret: qYafLvwiPOnBjAPrC1P93BgKilrepg
-    bucket-name: java-ai-sliver
+    access-key-id: ****//填个人的
+    access-key-secret: ****//填个人的
+    bucket-name: ****//填个人的
   redis:
     host: localhost
     port: 6379
     password: 123456
     database: 10
   wechat:
-    appid: wx2e51b9d3439d0996
-    secret: 437d472928cc535194e1ee50ff36297e
+    appid: ****************//填个人的
+    secret: *****************//填个人的
     mch_id: 1561414331
-    mch-serial-no: 4B3B3DC35414AD50B1B755BAF8DE9CC7CF407606
+    mch-serial-no: ****************//填个人的
     refund-notify-url: http://6de6f96e.r7.cpolar.cn/notify/refundSuccess
     notify-url: http://6de6f96e.r7.cpolar.cn/notify/paySuccess
-    api-v3-key: CZBK51236435wxpay4354343223FFDuv3
+    api-v3-key: *********************
